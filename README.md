@@ -6,7 +6,7 @@
 
 **Free, always. Learn by building, not just watching.**
 
-[![LinkedIn](https://www.linkedin.com/company/profosa/?viewAsMember=true))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow%20Profosa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/company/profosa/)
 [![Free](https://img.shields.io/badge/Cost-Free-brightgreen)](#)
 [![Students](https://img.shields.io/badge/Made%20for-Students-blue)](#)
 
@@ -63,7 +63,7 @@ Two neural networks compete: one creates fake faces, the other tries to catch th
 2. 🍴 **Fork** a project and run it on your own machine or on a free Kaggle GPU.
 3. 💡 **Open an issue** to suggest a project idea or report a problem.
 4. 🔧 **Send a pull request** with improvements or your own project.
-5. 🔗 **Follow us on [LinkedIn](https://www.linkedin.com/company/YOUR-PROFOSA-PAGE)** for updates.
+5. 🔗 **Follow us on [LinkedIn](https://www.linkedin.com/company/profosa/)** for updates.
 
 ## 🙏 Acknowledgements
 
