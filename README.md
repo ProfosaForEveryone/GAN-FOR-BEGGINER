@@ -6,7 +6,7 @@
 
 **Free, always. Learn by building, not just watching.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow%20Profosa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/company/YOUR-PROFOSA-PAGE)
+[![LinkedIn](https://www.linkedin.com/company/profosa/?viewAsMember=true))
 [![Free](https://img.shields.io/badge/Cost-Free-brightgreen)](#)
 [![Students](https://img.shields.io/badge/Made%20for-Students-blue)](#)
 
